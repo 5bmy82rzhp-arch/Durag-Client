@@ -3,7 +3,7 @@
 
 core.cheats = {
 	["Cheats"] = {
-		["xray"] = "xray",
+		["obviously xray"] = "xray",
 		["Fullbright"] = "fullbright",
 		["PrivBypass"] = "priv_bypass",
 		["AutoRespawn"] = "autorespawn",
